@@ -29,9 +29,7 @@ export default function Footer() {
 
         <a href="#projects" className="footer-link">Projects</a>
         <a href="#skills" className="footer-link">Skills</a>
-        <a href="#about" className="footer-link">About</a>
-        <a href={profile.resume} className="footer-link">Resume</a>
-      </div>
+        <a href="#about" className="footer-link">About</a>      </div>
 
       {/* Contact */}
       <div className="flex flex-col items-start gap-3">
