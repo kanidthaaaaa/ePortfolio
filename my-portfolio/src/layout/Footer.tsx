@@ -39,7 +39,7 @@ export default function Footer() {
 
         <a
           href={`mailto:${profile.email}`}
-          className="footer-link"
+          className="footer-link break-all"
         >
           {profile.email}
         </a>

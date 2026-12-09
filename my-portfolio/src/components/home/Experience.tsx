@@ -24,14 +24,14 @@ export default function Experience() {
             </p>
           </div>
 
-          <div className="text-right">
+          <div className="sm:text-right">
             <p className="text-[11px] text-[#858991]">
               {item.period}
             </p>
 
             <Link
               to="/projects/fmis-website"
-              className="mt-1 inline-flex items-center gap-1 text-[10px] text-[#626b76] hover:text-black"
+              className="mt-1 inline-flex items-center gap-1 text-xs sm:text-[10px] text-[#626b76] hover:text-black"
             >
               Related project
               <ArrowUpRight size={11} />

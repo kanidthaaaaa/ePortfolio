@@ -61,4 +61,10 @@ html {
   .footer-link:hover {
     color: #18212a;
   }
+
+  @media (max-width: 639px) {
+    .footer-link {
+      font-size: 13px;
+    }
+  }
 }
