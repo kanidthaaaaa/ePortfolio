@@ -20,7 +20,9 @@ export default function Home() {
         section.scrollIntoView({ behavior: "smooth", block: "start" });
       });
     }
-  }, [location.hash]);
+    // location.key changes on every click, so clicking a link to the
+    // section you're already "on" (same hash) still scrolls to it
+  }, [location.hash, location.key]);
 
   return (
     <>

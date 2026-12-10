@@ -105,7 +105,7 @@ export default function ProjectDetails() {
         initial={{ opacity: 0, y: -12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.45, ease: "easeOut" }}
-        className="relative z-10 px-6 pt-7 sm:px-10 lg:px-[5%]"
+        className="relative z-50 px-6 pt-7 sm:px-10 lg:px-[5%]"
       >
         <Navbar />
       </motion.div>
