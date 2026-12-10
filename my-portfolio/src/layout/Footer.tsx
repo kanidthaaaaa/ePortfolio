@@ -42,7 +42,12 @@ export default function Footer() {
           {profile.email}
         </a>
 
-      
+        <a
+          href={`tel:${profile.phone.replace(/\s/g, "")}`}
+          className="footer-link whitespace-nowrap"
+        >
+          {profile.phone}
+        </a>
 
         <SocialLinks />
       </div>

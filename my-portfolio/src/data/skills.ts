@@ -2,12 +2,14 @@ import type { SkillGroup } from "../types";
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: "Programming",
+    title: "Programming Languages",
     skills: [
       "Python",
+      "Java",
       "JavaScript",
       "TypeScript",
       "C++",
+      "PHP",
     ],
   },
 
@@ -15,11 +17,13 @@ export const skillGroups: SkillGroup[] = [
     title: "Data Analytics",
     skills: [
       "Excel",
+      "Power BI",
       "SQL",
       "Pandas",
       "NumPy",
       "Matplotlib",
       "Seaborn",
+      "scikit-learn",
     ],
   },
 
@@ -43,15 +47,20 @@ export const skillGroups: SkillGroup[] = [
   },
 
   {
-    title: "Database & Tools",
+    title: "Database",
     skills: [
       "MySQL",
-      "Sequelize",
+      "PostgreSQL",
+    ],
+  },
+
+  {
+    title: "Tools",
+    skills: [
       "Git",
       "GitHub",
       "Postman",
       "Jupyter Notebook",
-      "AWS Cloud Foundations",
     ],
   },
 ];

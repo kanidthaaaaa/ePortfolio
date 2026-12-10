@@ -29,7 +29,7 @@ export const caseStudies: CaseStudy[] = [
     role: "Data Analyst",
     timeline: "November 2026",
     platform: "Jupyter Notebook",
-    tools: ["Python", "Pandas", "NumPy", "Excel", "Matplotlib"],
+    tools: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Plotly", "SciPy", "scikit-learn", "openpyxl"],
     overview:
       "This project analyzes one year of e-commerce data from 2019 across five datasets, covering sales, customers, coupons, marketing spend, and tax rates. The objective was to understand business performance, explore customer purchasing patterns, and evaluate marketing effectiveness. The analysis combines data visualization, customer segmentation, and predictive modeling.",
     problem:
@@ -49,7 +49,7 @@ export const caseStudies: CaseStudy[] = [
     subtitle:
       "Analyzing delivery data to identify the key factors affecting delivery time and provide insights to improve operational efficiency.",
     category: "Data Analysis",
-    year: "Project year",
+    year: "2026",
     role: "Data Analyst",
     timeline: "April 2026",
     platform: "Jupyter Notebook",
@@ -96,7 +96,7 @@ export const caseStudies: CaseStudy[] = [
     title: "FMIS Website",
     subtitle:
       "Developing responsive government website interfaces and improving the presentation of Financial Management Information System.",
-    category: "Frontend Development",
+    category: "Web Development",
     year: "2026",
     role: "Frontend Developer Intern",
     timeline: "June 2026",

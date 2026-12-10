@@ -16,7 +16,6 @@ export const projects: Project[] = [
       "Python",
       "Pandas",
       "NumPy",
-      "Excel",
       "Matplotlib",
     ],
   },

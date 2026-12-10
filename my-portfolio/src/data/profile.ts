@@ -9,7 +9,7 @@ export const profile = {
 
   email: "rathkanidthasor@gmail.com",
 
-  github: "https://github.com/kanidthaaaaa",
+  phone: "(+855) 12 600 355",
 
   linkedin: "https://www.linkedin.com/in/rathkanidtha-sor-8b2019271/",
 

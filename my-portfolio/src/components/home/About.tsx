@@ -13,7 +13,7 @@ export default function About() {
 
       <div className="max-w-[650px] space-y-4 text-[13px] leading-[1.9] text-[#777b83]">
         <p>
-          I'm a Computer Science student at the American
+          I'm a fourth-year Computer Science student at the American
           University of Phnom Penh (AUPP) with an interest in
           data analytics and software development.
         </p>
